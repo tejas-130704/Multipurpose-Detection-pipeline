@@ -1,0 +1,66 @@
+# ---- Secrets & local environment --------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.ui.example
+
+# ---- Python & test caches ----------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# ---- Model weights, ONNX & TensorRT engines (heavy files) --------------------
+models/
+person_detector/models/
+*.engine
+*.onnx
+*.pth
+*.pt
+*.bin
+*.trt
+*.plan
+*.weights
+*.safetensors
+
+# ---- Runtime data, databases, outputs & sample test media --------------------
+data/
+output/
+testing/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.webm
+
+# ---- Node / React / Vite (rebuilt automatically by scripts/run_ui.sh) --------
+node_modules/
+webui/node_modules/
+webui/dist/
+npm-debug.log*
+*.local
+
+# ---- OS / IDE / logs / archives ----------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.log
+*.zip
+.vscode/
+.idea/

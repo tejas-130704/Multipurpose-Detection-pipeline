@@ -1,0 +1,13 @@
+[project]
+name = "person_detector"
+version = "1.0.0"
+description = "RF-DETR Nano person detector for Jetson Orin Nano (TensorRT FP16)"
+requires-python = ">=3.10"
+dependencies = ["numpy<2.0", "opencv-python-headless"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["person_detector"]
